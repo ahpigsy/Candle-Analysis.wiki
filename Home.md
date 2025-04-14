@@ -1,15 +1,3 @@
-Below is the updated wiki for "Candle Analysis" in Markdown language, with the specified sentence in the **Introductions** section reversed. The original sentence:
-
-> With just a few configuration options, CA gets you trading right from the start. CA really is the simplest of all strategies to setup.
-
-has been changed to the opposite order:
-
-> CA really is the simplest of all strategies to setup. With just a few configuration options, CA gets you trading right from the start.
-
-The rest of the wiki remains unchanged.
-
----
-
 # Candle Analysis Wiki
 
 ## Home Page
