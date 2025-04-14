@@ -1,1 +1,215 @@
-# Welcome to the Candle-Analysis Tutorial
+Below is the updated wiki for "Candle Analysis" in Markdown language, with the specified sentence in the **Introductions** section reversed. The original sentence:
+
+> With just a few configuration options, CA gets you trading right from the start. CA really is the simplest of all strategies to setup.
+
+has been changed to the opposite order:
+
+> CA really is the simplest of all strategies to setup. With just a few configuration options, CA gets you trading right from the start.
+
+The rest of the wiki remains unchanged.
+
+---
+
+# Candle Analysis Wiki
+
+## Home Page
+
+Welcome to the official wiki for **Candle Analysis**, a powerful and user-friendly trading strategy for Gunbot, developed by Ahpigsy, the creator of Expected Move and Expected Move Plus. This wiki provides everything you need to get started, understand the strategy, and optimize your trading experience.
+
+Candle Analysis (CA) leverages visual candle pattern analysis to identify prime buying opportunities and execute profit-driven sell decisions—no complex math or indicators required. It’s like having an expert trader’s eye on the market, working for you 24/7.
+
+### Navigation
+- [Introductions](#introductions)
+- [Getting Started](#getting-started)
+- [How to Trade](#how-to-trade)
+- [Understanding the Side Panel](#understanding-the-side-panel)
+- [Best Practices and Notes](#best-practices-and-notes)
+- [Screenies](#screenies)
+
+---
+
+## Introductions
+
+**Candle Analysis** is a streamlined trading strategy designed for Gunbot users who want to hit the ground running with minimal setup. CA really is the simplest of all strategies to setup. With just a few configuration options, CA gets you trading right from the start.
+
+CA uses visual candle pattern analysis to identify prime buying opportunities and make smart, profit-driven sell decisions—no complex math or indicators required. It’s like having an expert trader’s eye on the market, working for you 24/7. In Limit Sell mode, CA strategically buys and sells to lock in incremental profits, preserving your capital while waiting for a larger payoff. In "Fully Send" mode, CA utilizes your capital to DCA (dollar cost average), building your position over time. When the right conditions are detected, CA holds your quote asset, selling only at the most opportune moment to capture the highest profit. In theory, this approach can lead to substantial, even infinite, profits over time.
+
+### Key Features
+- **Minimal Setup**: Get started quickly with just a few configuration options.
+- **Visual Candle Analysis**: Identifies buying opportunities using candle patterns.
+- **Flexible Modes**: Supports Limit Sell mode for incremental profits and Fully Send mode for DCA with maximum profit sells.
+- **Profit-Driven Sells**: Sells only at the most opportune moment to maximize gains.
+- **Side Panel Insights**: Provides real-time financial and trading information for better decision-making.
+
+CA is available for purchase through the Gunbot Community Developer website at [https://www.gunbot.com/devcommunity/expectedmove/](https://www.gunbot.com/devcommunity/expectedmove/), where you can also grab Expected Move and Expected Move Plus. For a limited time, CA is available directly through the Expected Move Telegram community for an introductory price of $115 USD. Join the community at [https://t.me/+lyDYxBTV0atkMTc1](https://t.me/+lyDYxBTV0atkMTc1) and contact Ahpigsy to take advantage of this offer.
+
+---
+
+## Getting Started
+
+### Prerequisites
+- **Gunbot License**: Ensure you have an active Gunbot license.
+- **Exchange API Keys**: Configure your exchange API keys in Gunbot (e.g., Binance, KuCoin).
+- **Candle Analysis Strategy**: Purchase the strategy from the Gunbot Community Developer website or through the Expected Move Telegram community.
+
+---
+
+## How to Trade
+
+Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Fully Send Mode**. Here’s how to trade with each:
+
+### Limit Sell Mode
+
+![Limit Sell Mode Overview](https://example.com/limit-sell-mode-screenshot.png)
+
+- **Enable Limit Sell Mode**: Configure your settings to enable limit sell orders.
+- **Behavior**:
+  - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
+  - After a buy, CA places limit sell orders at profit levels, when Limit Sell Enabled (both at the fixed profit target and the expected move percentage). Candle Analysis will calculate the profit target for you, however you can override this by putting a larger value in, rather than the default 0.5%.
+  - If Limit Sell at Expected Move % is enabled only 1 limit sell order is placed and that is at the Expected Move % price.
+  - This mode locks in incremental profits, preserving capital while waiting for a larger payoff.
+- **Monitoring**:
+  - Watch the `Current Message` in the side panel for buy execution messages with limit sells placed.
+  - Check the `Minimum Sell Level` to see the price at which CA will sell if not using limit orders.
+
+### Fully Send Mode
+- **Disable Limit Sell Mode**: Configure your settings to disable limit sell orders.
+- **Behavior**:
+  - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
+  - CA holds your quote asset, selling only at the most opportune moment to capture the highest profit (when the price exceeds the `Minimum Sell Level` and a market reversal is detected).
+- **Monitoring**:
+  - Watch for buy execution messages in the side panel indicating CA is awaiting the `Minimum Sell Level`.
+  - Look for profit-related messages when your position is in profit and the price is above the `Minimum Sell Level`.
+
+### General Trading Steps
+1. **Set Up Your Pair**:
+   - Configure your trading pair with the desired settings (e.g., trading limit, profit target).
+   - Ensure buying and selling are enabled in your configuration.
+
+2. **Enable Safe Mode (Optional)**:
+   - Enable safe mode in your configuration to avoid trading in sideways markets or during low volatility periods.
+
+3. **Monitor the Side Panel**:
+   - Use the side panel to track your position, profit, and strategy status.
+   - Look for profit-related messages to know when CA is holding for a high-profit sell.
+
+4. **Adjust Settings as Needed**:
+   - If you want an initial buy, enable the appropriate setting in your configuration.
+   - If you want to stop trading after a full sell, enable the relevant setting in your configuration.
+
+5. **Review Logs**:
+   - Check the Gunbot logs for detailed information on buy/sell decisions and skipped trades.
+
+---
+
+## Understanding the Side Panel
+
+The Candle Analysis side panel provides real-time insights into your trading activity and strategy performance. It’s divided into two sections: **FINANCIAL** and **TRADING INFO**.
+
+### FINANCIAL Section
+- **`% Profit Vol (ROI)`**: The Return on Investment (ROI) as a percentage, calculated as `(totalPnl / totalCost) * 100`.
+- **`Average Buy Price`**: The average buy price (ABP) of your current position. Displays `0.000000` if no significant position exists.
+- **`Total Profit`**: The total realized profit/loss (PnL) for the pair, in the base currency.
+- **`Buy Orders`**: The total number of buy orders executed.
+- **`Sell Orders`**: The total number of sell orders executed.
+- **`Total Orders`**: The total number of orders (buy + sell).
+- **`Buy/Sell Ratio`**: The ratio of sell orders to buy orders.
+- **`Trading Days`**: The number of days since the first order.
+- **`Avg. Daily Profit`**: The average daily profit, calculated as `totalPnl / tradingDays`.
+
+### TRADING INFO Section
+- **`Profit Target`**: The effective profit target percentage, adjusted dynamically based on expected range.
+- **`Minimum Sell Level`**: The minimum price at which a sell can occur, calculated as `ABP * (1 + effectiveProfitTarget / 100)`.
+- **`Trading Limit`**: The amount of base currency to spend per buy, as set in your configuration.
+- **`Trading Period`**: The candle period used for trading, as set in your configuration.
+- **`Current Message`**: The current status message (e.g., messages indicating buy/sell actions or waiting states).
+- **`Expected Move % Range`**: The expected price movement range as a percentage, based on historical candle data.
+- **`Limit Sell Enabled`**: Displays `O` (enabled, green) or `X` (disabled, red) based on your configuration.
+- **`Limit Sell at EM%`**: Displays `O` (enabled, green) or `X` (disabled, red) based on your configuration.
+- **`Safe Mode`**: Displays `O` (enabled, green) or `X` (disabled, red) based on your configuration.
+
+---
+
+## Best Practices and Notes
+
+### Best Practices
+- **Start with Safe Mode Enabled**:
+  - Enable safe mode to avoid trading in sideways markets or during low volatility, reducing the risk of unprofitable trades.
+- **Use a Reasonable Trading Limit**:
+  - Set a trading limit that you’re comfortable risking per buy (e.g., 100 USDT). Ensure you have sufficient base currency in your wallet.
+- **Monitor Side Panel Messages**:
+  - Regularly check the `Current Message` to understand what CA is doing (e.g., buying, selling, waiting).
+- **Adjust Profit Target**:
+  - Set a realistic profit target (e.g., 2% to 5%) based on market conditions. Higher targets may delay sells but aim for larger profits.
+- **Test with a Small Position**:
+  - Start with a small trading limit to test CA’s behavior on your chosen pair before scaling up.
+- **Enable Logging**:
+  - Ensure Gunbot logging is enabled to debug issues like skipped buys or sells (e.g., messages indicating low volatility).
+
+### Notes
+- **Heikin Ashi Candles**:
+  - CA uses Heikin Ashi candles for its buy/sell signals, which are smoothed versions of regular candles. This reduces noise but may lag behind rapid price movements.
+- **Timing Delays**:
+  - The strategy includes a delay to ensure config values are loaded correctly. If you see an error message about failed config loading, check your configuration for missing or invalid settings.
+- **Fully Send Mode**:
+  - In Fully Send mode, CA will hold your position until a significant profit is achievable, which may take longer but aims for maximum gains.
+- **Market Volatility**:
+  - CA performs best in trending markets. In choppy or sideways markets, safe mode can help avoid unprofitable trades.
+
+---
+
+## Screenies
+
+Here are some screenshots to help you visualize Candle Analysis in action. (Note: Since I cannot generate or upload images, these are placeholders for you to add actual screenshots.)
+
+### Screenshot 1: Side Panel Overview
+- **Description**: The side panel showing the FINANCIAL and TRADING INFO sections during a trade.
+- **Image**: [Insert screenshot of the Gunbot UI with the side panel visible, highlighting ROI, Total Profit, Trading Limit, and Current Message.]
+
+### Screenshot 2: Buy Execution
+- **Description**: A log and side panel update showing a successful buy execution with limit sells placed.
+- **Image**: [Insert screenshot of the Gunbot logs and side panel showing a buy execution message.]
+
+### Screenshot 3: Moon Mode
+- **Description**: The side panel displaying a profit-related message when the position is in profit.
+- **Image**: [Insert screenshot of the side panel with the profit message in lime color.]
+
+### Screenshot 4: Config Setup
+- **Description**: An example configuration setup for a trading pair using Candle Analysis.
+- **Image**: [Insert screenshot of a text editor showing the configuration file with the `pairs` and `strategies` sections configured for Candle Analysis.]
+
+---
+
+### Adding Screenshots
+To add actual screenshots to this wiki:
+1. Take screenshots of the relevant Gunbot UI elements (e.g., side panel, logs, configuration file).
+2. Upload the images to a hosting service or your wiki platform (e.g., GitHub, a Gunbot community forum).
+3. Replace the `[Insert screenshot...]` placeholders with the appropriate Markdown image syntax, e.g.:
+   ```markdown
+   ![Side Panel Overview](https://example.com/side-panel-screenshot.png)
+   ```
+
+---
+
+## Conclusion
+This wiki provides a comprehensive guide to using Candle Analysis with Gunbot. By following the steps in **Getting Started**, learning **How to Trade**, understanding the **Side Panel**, and applying **Best Practices**, you can effectively trade with CA and maximize your profits. For further assistance, join the Expected Move Telegram community at [https://t.me/+lyDYxBTV0atkMTc1](https://t.me/+lyDYxBTV0atkMTc1) and reach out to Ahpigsy.
+
+Happy trading! 🚀
+
+---
+
+### Changes Made
+1. **Reversed Sentence Order in Introductions Section**:
+   - Changed the sentence in the **Introductions** section from:
+     ```
+     With just a few configuration options, CA gets you trading right from the start. CA really is the simplest of all strategies to setup.
+     ```
+     to:
+     ```
+     CA really is the simplest of all strategies to setup. With just a few configuration options, CA gets you trading right from the start.
+     ```
+
+2. **Maintained Other Sections**:
+   - Kept the content of all other sections unchanged, ensuring the structure and remaining descriptions remain as they were in the previous version.
+
+This updated wiki now reflects the reversed order of the sentences in the **Introductions** section, emphasizing the simplicity of setup first. Let me know if you’d like further adjustments!
