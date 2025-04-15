@@ -16,7 +16,7 @@ Candle Analysis (CA) leverages visual candle pattern analysis to identify prime 
 
 ---
 
-## Introductions
+## Introduction
 
 **Candle Analysis** is a streamlined trading strategy designed for Gunbot users who want to hit the ground running with minimal setup. CA really is the simplest of all strategies to setup. With just a few configuration options, CA gets you trading right from the start.
 
