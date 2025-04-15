@@ -171,7 +171,7 @@ The Candle Analysis side panel provides real-time insights into your trading act
 
 Here are some screenshots to help you visualize Candle Analysis in action. (Note: Since I cannot generate or upload images, these are placeholders for you to add actual screenshots.)
 
-### Screenshot 1: Side Panel Overview
+### Screenshot 1: What a CA trade looks like
 - **Description**: The side panel showing the FINANCIAL and TRADING INFO sections during a trade.
 - **Image**: [Insert screenshot of the Gunbot UI with the side panel visible, highlighting ROI, Total Profit, Trading Limit, and Current Message.]
 
