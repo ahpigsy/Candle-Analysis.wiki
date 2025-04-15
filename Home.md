@@ -172,8 +172,8 @@ The Candle Analysis side panel provides real-time insights into your trading act
 Here are some screenshots to help you visualize Candle Analysis in action. (Note: Since I cannot generate or upload images, these are placeholders for you to add actual screenshots.)
 
 ### Screenshot 1: What a CA trade looks like
-- **Description**: The side panel showing the FINANCIAL and TRADING INFO sections during a trade.
-- **Image**: [Insert screenshot of the Gunbot UI with the side panel visible, highlighting ROI, Total Profit, Trading Limit, and Current Message.]
+- **Description**: CA 'eye balls' candle action to buy low and sell high. Using DCA to maximise capital usage. Then holding your position increasing profit until the right pullback is detected and your position is sold.  Incremental buy/sells occur in a sidways market. CA will then hold off buying when a downturn is detected. Waiting for the next uptrend to buy.
+![image](https://github.com/user-attachments/assets/54b712e0-8817-4a11-af82-ec96eae537b1)
 
 ### Screenshot 2: Buy Execution
 - **Description**: A log and side panel update showing a successful buy execution with limit sells placed.
