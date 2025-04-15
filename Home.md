@@ -7,7 +7,7 @@ Welcome to the official wiki for **Candle Analysis**, a powerful and user-friend
 Candle Analysis (CA) leverages visual candle pattern analysis to identify prime buying opportunities and execute profit-driven sell decisions—no complex math or indicators required. It’s like having an expert trader’s eye on the market, working for you 24/7.
 
 ### Navigation
-- [Introductions](#introductions)
+- [Introduction](#introductions)
 - [Getting Started](#getting-started)
 - [How to Trade](#how-to-trade)
 - [Understanding the Side Panel](#understanding-the-side-panel)
