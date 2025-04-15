@@ -46,6 +46,41 @@ CA is available for purchase through the Gunbot Community Developer website at [
 
 Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Fully Send Mode**. Here’s how to trade with each:
 
+### General Trading Steps
+1. **Add your pair**:
+   - Add the trading pair you wish to trade with (e.g., USDT-BTC) in your Gunbot configuration or interface.
+
+2. **Choose Candle Analysis as your Strategy**:
+   - Select Candle Analysis as the trading strategy for your chosen pair, as shown in the image below.
+
+![image](https://github.com/user-attachments/assets/2dc1f9e4-8740-4588-87b5-793d891374f9)
+
+![image](https://github.com/user-attachments/assets/0dc0ccf4-5116-462a-9017-5e9013f1d2e0)
+
+3. **Set Up Your Pair**:
+
+![image](https://github.com/user-attachments/assets/648ba5c6-e90b-4149-a741-92626bf3dba7)
+
+   - Configure your trading pair with the desired settings (e.g., trading limit, profit target).
+   - Ensure buying and selling are enabled in your configuration.
+
+4. **Enable Safe Mode (Optional)**:
+
+![image](https://github.com/user-attachments/assets/3f4d1ba9-b95f-4566-acbf-e7e75584863a)
+
+   - Enable safe mode in your configuration to avoid trading in sideways markets or during low volatility periods.
+
+5. **Monitor the Side Panel**:
+   - Use the side panel to track your position, profit, and strategy status.
+   - Look for profit-related messages to know when CA is holding for a high-profit sell.
+
+6. **Adjust Settings as Needed**:
+   - If you want an initial buy, enable the appropriate setting in your configuration.
+   - If you want to stop trading after a full sell, enable the relevant setting in your configuration.
+
+7. **Review Logs**:
+   - Check the Gunbot logs for detailed information on buy/sell decisions and skipped trades.
+
 ### Limit Sell Mode
 
 ![Limit Sell Mode Overview](https://example.com/limit-sell-mode-screenshot.png)
@@ -68,25 +103,6 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Full
 - **Monitoring**:
   - Watch for buy execution messages in the side panel indicating CA is awaiting the `Minimum Sell Level`.
   - Look for profit-related messages when your position is in profit and the price is above the `Minimum Sell Level`.
-
-### General Trading Steps
-1. **Set Up Your Pair**:
-   - Configure your trading pair with the desired settings (e.g., trading limit, profit target).
-   - Ensure buying and selling are enabled in your configuration.
-
-2. **Enable Safe Mode (Optional)**:
-   - Enable safe mode in your configuration to avoid trading in sideways markets or during low volatility periods.
-
-3. **Monitor the Side Panel**:
-   - Use the side panel to track your position, profit, and strategy status.
-   - Look for profit-related messages to know when CA is holding for a high-profit sell.
-
-4. **Adjust Settings as Needed**:
-   - If you want an initial buy, enable the appropriate setting in your configuration.
-   - If you want to stop trading after a full sell, enable the relevant setting in your configuration.
-
-5. **Review Logs**:
-   - Check the Gunbot logs for detailed information on buy/sell decisions and skipped trades.
 
 ---
 
@@ -187,17 +203,20 @@ Happy trading! 🚀
 ---
 
 ### Changes Made
-1. **Reversed Sentence Order in Introductions Section**:
-   - Changed the sentence in the **Introductions** section from:
+1. **Added New Bullet Points in General Trading Steps**:
+   - Added the following bullet points as the first two steps in the **General Trading Steps** subsection of **How to Trade**, before the existing "Set Up Your Pair" step:
      ```
-     With just a few configuration options, CA gets you trading right from the start. CA really is the simplest of all strategies to setup.
+     1. **Add your pair**:
+        - Add the trading pair you wish to trade with (e.g., USDT-BTC) in your Gunbot configuration or interface.
+
+     2. **Choose Candle Analysis as your Strategy**:
+        - Select Candle Analysis as the trading strategy for your chosen pair, as shown in the image below.
+
+        ![Selecting Candle Analysis Strategy](https://example.com/select-candle-analysis-screenshot.png)
      ```
-     to:
-     ```
-     CA really is the simplest of all strategies to setup. With just a few configuration options, CA gets you trading right from the start.
-     ```
+   - The existing steps were renumbered accordingly, resulting in a total of seven steps in the **General Trading Steps** subsection.
 
 2. **Maintained Other Sections**:
    - Kept the content of all other sections unchanged, ensuring the structure and remaining descriptions remain as they were in the previous version.
 
-This updated wiki now reflects the reversed order of the sentences in the **Introductions** section, emphasizing the simplicity of setup first. Let me know if you’d like further adjustments!
+This updated wiki now includes the additional steps for adding a pair and choosing Candle Analysis as the strategy, complete with a placeholder for an image to illustrate the strategy selection process. Let me know if you’d like further adjustments!
