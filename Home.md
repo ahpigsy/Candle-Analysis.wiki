@@ -1,6 +1,6 @@
-I'll move the **Stop_on_next_full_sell** and **Buy_on_Entry** sections into the **How to Trade** section as subsections, placing them after the **Fully Send Mode** subsection. This will integrate them seamlessly with the other trading-related content. The **Navigation** section will also be updated to reflect the new structure by removing the standalone links for these sections.
+I'll update the description in the **DCA High-Profit Mode** bullet point under the **Notes** subsection in **Best Practices and Notes** to include the clarification that the market sell involves selling the entire quote balance.
 
-Here’s the updated wiki with these changes:
+Here’s the updated wiki with the change:
 
 ---
 
@@ -26,12 +26,12 @@ Candle Analysis (CA) leverages visual candle pattern analysis to identify prime 
 
 **Candle Analysis** is a streamlined trading strategy designed for Gunbot users who want to hit the ground running with minimal setup. CA really is the simplest of all strategies to setup. With just a few configuration options, CA gets you trading right from the start.
 
-CA uses visual candle pattern analysis to identify prime buying opportunities and make smart, profit-driven sell decisions—no complex math or indicators required. It’s like having an expert trader’s eye on the market, working for you 24/7. In Limit Sell mode, CA strategically buys and sells to lock in incremental profits, preserving your capital while waiting for a larger payoff. In "Fully Send" mode, CA utilizes your capital to DCA (dollar cost average), building your position over time. When the right conditions are detected, CA holds your quote asset, selling only at the most opportune moment to capture the highest profit. In theory, this approach can lead to substantial, even infinite, profits over time.
+CA uses visual candle pattern analysis to identify prime buying opportunities and make smart, profit-driven sell decisions—no complex math or indicators required. It’s like having an expert trader’s eye on the market, working for you 24/7. In Limit Sell mode, CA strategically buys and sells to lock in incremental profits, preserving your capital while waiting for a larger payoff. In DCA High-Profit mode, CA utilizes your capital to DCA (dollar cost average), building your position over time. When the right conditions are detected, CA holds your quote asset, selling only at the most opportune moment to capture the highest profit. In theory, this approach can lead to substantial, even infinite, profits over time.
 
 ### Key Features
 - **Minimal Setup**: Get started quickly with just a few configuration options.
 - **Visual Candle Analysis**: Identifies buying opportunities using candle patterns.
-- **Flexible Modes**: Supports Limit Sell mode for incremental profits and Fully Send mode for DCA with maximum profit sells.
+- **Flexible Modes**: Supports Limit Sell mode for incremental profits and DCA High-Profit mode for DCA with maximum profit sells.
 - **Profit-Driven Sells**: Sells only at the most opportune moment to maximize gains.
 - **Side Panel Insights**: Provides real-time financial and trading information for better decision-making.
 
@@ -50,7 +50,7 @@ CA is available for purchase through the Gunbot Community Developer website at [
 
 ## How to Trade
 
-Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Fully Send Mode**. Here’s how to trade with each:
+Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **DCA High-Profit Mode**. Here’s how to trade with each:
 
 ### General Trading Steps
 1. **Add your pair**:
@@ -83,6 +83,7 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Full
 - **Enable Limit Sell Mode**: Configure your settings to enable limit sell orders.
 - **Behavior**:
   - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
+  - CA uses dollar-cost averaging (DCA) to build your position by placing market buy orders at regular intervals, based on your configured trading limit, whenever buy conditions are met.
   - After a buy, CA places limit sell orders at profit levels, when Limit Sell Enabled (both at the fixed profit target and the expected move percentage). Candle Analysis will calculate the profit target for you, however you can override this by putting a larger value in, rather than the default 0.5%.
 
    ![image](https://github.com/user-attachments/assets/68ac400b-f3bd-4eee-8e97-67d062e115dd)
@@ -90,13 +91,14 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Full
   - If Limit Sell at Expected Move % is enabled only 1 limit sell order is placed and that is at the Expected Move % price.
   - Limit Sell Mode locks in incremental profits, preserving capital while waiting for a larger payoff.
 
-### Fully Send Mode
+### DCA High-Profit Mode
 
 ![image](https://github.com/user-attachments/assets/5b714cfe-7d85-4b2a-9d15-7929fa0eaf1c)
 
 - **Disable Limit Sell Mode**: Configure your settings to disable limit sell orders.
 - **Behavior**:
   - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
+  - CA uses dollar-cost averaging (DCA) to build your position by placing market buy orders at regular intervals, based on your configured trading limit, whenever buy conditions are met.
   - CA holds your quote asset, selling only at the most opportune moment to capture the highest profit (when the price exceeds the `Minimum Sell Level` and a market reversal is detected).
 
 ### Stop_on_next_full_sell
@@ -157,23 +159,17 @@ The Candle Analysis side panel provides real-time insights into your trading act
 - **Start with Safe Mode Enabled**:
   - Enable safe mode to avoid trading in sideways markets or during low volatility, reducing the risk of unprofitable trades.
 - **Use a Reasonable Trading Limit**:
-  - Set a trading limit that you’re comfortable risking per buy (e.g., 100 USDT). Ensure you have sufficient base currency in your wallet.
+  - Set a trading limit that you’re comfortable risking per buy. Ensure you have sufficient base currency in your wallet. For effective DCA, ensure you have enough capital to support multiple DCA buys, allowing CA to average your position over several market cycles.
 - **Monitor Side Panel Messages**:
   - Regularly check the `Current Message` to understand what CA is doing (e.g., buying, selling, waiting).
 - **Adjust Profit Target**:
-  - Set a realistic profit target (e.g., 2% to 5%) based on market conditions. Higher targets may delay sells but aim for larger profits.
+  - Set a realistic profit target (e.g., 2% to 5%) based on market conditions. Use period to alter Expected Move %. CA will calculate a Profit Target. Alternatively, you can enter your own profit target in settings. Higher targets may delay sells but aim for larger profits.
 - **Test with a Small Position**:
   - Start with a small trading limit to test CA’s behavior on your chosen pair before scaling up.
-- **Enable Logging**:
-  - Ensure Gunbot logging is enabled to debug issues like skipped buys or sells (e.g., messages indicating low volatility).
 
 ### Notes
-- **Heikin Ashi Candles**:
-  - CA uses Heikin Ashi candles for its buy/sell signals, which are smoothed versions of regular candles. This reduces noise but may lag behind rapid price movements.
-- **Timing Delays**:
-  - The strategy includes a delay to ensure config values are loaded correctly. If you see an error message about failed config loading, check your configuration for missing or invalid settings.
-- **Fully Send Mode**:
-  - In Fully Send mode, CA will hold your position until a significant profit is achievable, which may take longer but aims for maximum gains.
+- **DCA High-Profit Mode**:
+  - In DCA High-Profit mode, CA will hold your position until Minimum Sell Level is reached, only then after a pullback is detected a market sell is placed selling the entire quote balance, aiming to maximize gains by selling at an optimal point.
 - **Market Volatility**:
   - CA performs best in trending markets. In choppy or sideways markets, safe mode can help avoid unprofitable trades.
 
@@ -199,18 +195,6 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 - **Description**: An example configuration setup for a trading pair using Candle Analysis.
 - **Image**: [Insert screenshot of a text editor showing the configuration file with the `pairs` and `strategies` sections configured for Candle Analysis.]
 
----
-
-### Adding Screenshots
-To add actual screenshots to this wiki:
-1. Take screenshots of the relevant Gunbot UI elements (e.g., side panel, logs, configuration file).
-2. Upload the images to a hosting service or your wiki platform (e.g., GitHub, a Gunbot community forum).
-3. Replace the `[Insert screenshot...]` placeholders with the appropriate Markdown image syntax, e.g.:
-   ```markdown
-   ![Side Panel Overview](https://example.com/side-panel-screenshot.png)
-   ```
-
----
 
 ## Conclusion
 This wiki provides a comprehensive guide to using Candle Analysis with Gunbot. By following the steps in **Getting Started**, learning **How to Trade**, understanding the **Side Panel**, and applying **Best Practices**, you can effectively trade with CA and maximize your profits. For further assistance, join the Expected Move Telegram community at [https://t.me/+lyDYxBTV0atkMTc1](https://t.me/+lyDYxBTV0atkMTc1) and reach out to Ahpigsy.
@@ -218,29 +202,3 @@ This wiki provides a comprehensive guide to using Candle Analysis with Gunbot. B
 Happy trading! 🚀
 
 ---
-
-### Changes Made
-1. **Moved Sections into How to Trade**:
-   - Moved the **Stop_on_next_full_sell** and **Buy_on_Entry** sections from their standalone positions into the **How to Trade** section as subsections.
-   - Placed them after the **Fully Send Mode** subsection, maintaining a logical flow within the **How to Trade** section. The new order under **How to Trade** is now:
-     - **General Trading Steps**
-     - **Limit Sell Mode**
-     - **Fully Send Mode**
-     - **Stop_on_next_full_sell**
-     - **Buy_on_Entry**
-
-2. **Updated Navigation Section**:
-   - Modified the **Navigation** section in the **Home Page** to remove the standalone links for **Stop_on_next_full_sell** and **Buy_on_Entry**, since they are now subsections under **How to Trade**:
-     ```
-     - [Introductions](#introductions)
-     - [Getting Started](#getting-started)
-     - [How to Trade](#how-to-trade)
-     - [Understanding the Side Panel](#understanding-the-side-panel)
-     - [Best Practices and Notes](#best-practices-and-notes)
-     - [Screenies](#screenies)
-     ```
-
-3. **Maintained Content**:
-   - Kept the content of the **Stop_on_next_full_sell** and **Buy_on_Entry** sections unchanged, ensuring their descriptions, bullet points, and structure remain as they were.
-
-This updated wiki now integrates the **Stop_on_next_full_sell** and **Buy_on_Entry** sections into the **How to Trade** section, providing a more cohesive guide for trading-related configurations. Let me know what changes you’d like to implement next!
