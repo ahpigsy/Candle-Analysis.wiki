@@ -1,3 +1,9 @@
+I'll move the **Stop_on_next_full_sell** and **Buy_on_Entry** sections into the **How to Trade** section as subsections, placing them after the **Fully Send Mode** subsection. This will integrate them seamlessly with the other trading-related content. The **Navigation** section will also be updated to reflect the new structure by removing the standalone links for these sections.
+
+Here’s the updated wiki with these changes:
+
+---
+
 # Candle Analysis Wiki
 
 ## Home Page
@@ -53,24 +59,22 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Full
 2. **Choose Candle Analysis as your Strategy**:
    - Select Candle Analysis as the trading strategy for your chosen pair, as shown in the image below.
 
-![image](https://github.com/user-attachments/assets/2dc1f9e4-8740-4588-87b5-793d891374f9)
+   ![image](https://github.com/user-attachments/assets/2dc1f9e4-8740-4588-87b5-793d891374f9)
 
-![image](https://github.com/user-attachments/assets/0dc0ccf4-5116-462a-9017-5e9013f1d2e0)
+   ![image](https://github.com/user-attachments/assets/0dc0ccf4-5116-462a-9017-5e9013f1d2e0)
 
 3. **Set Up Your Pair**:
 
-![image](https://github.com/user-attachments/assets/648ba5c6-e90b-4149-a741-92626bf3dba7)
+   ![image](https://github.com/user-attachments/assets/648ba5c6-e90b-4149-a741-92626bf3dba7)
 
    - Configure your trading pair with the desired settings (e.g., trading limit, profit target).
    - Ensure buying and selling are enabled in your configuration.
 
 4. **Enable Safe Mode (Optional)**:
 
-![image](https://github.com/user-attachments/assets/3f4d1ba9-b95f-4566-acbf-e7e75584863a)
+   ![image](https://github.com/user-attachments/assets/3f4d1ba9-b95f-4566-acbf-e7e75584863a)
 
    - Enable safe mode in your configuration to avoid trading in sideways markets or during low volatility periods.
-
-
 
 ### Limit Sell Mode
 
@@ -81,7 +85,7 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Full
   - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
   - After a buy, CA places limit sell orders at profit levels, when Limit Sell Enabled (both at the fixed profit target and the expected move percentage). Candle Analysis will calculate the profit target for you, however you can override this by putting a larger value in, rather than the default 0.5%.
 
-![image](https://github.com/user-attachments/assets/68ac400b-f3bd-4eee-8e97-67d062e115dd)
+   ![image](https://github.com/user-attachments/assets/68ac400b-f3bd-4eee-8e97-67d062e115dd)
 
   - If Limit Sell at Expected Move % is enabled only 1 limit sell order is placed and that is at the Expected Move % price.
   - Limit Sell Mode locks in incremental profits, preserving capital while waiting for a larger payoff.
@@ -94,6 +98,30 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Full
 - **Behavior**:
   - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
   - CA holds your quote asset, selling only at the most opportune moment to capture the highest profit (when the price exceeds the `Minimum Sell Level` and a market reversal is detected).
+
+### Stop_on_next_full_sell
+
+This section explains the **Stop_on_next_full_sell** configuration option, which allows you to control whether trading should pause after a full sell.
+
+- **Enable Stop_on_next_full_sell**:
+  - Configure your settings to enable this option if you want trading to stop after a full sell occurs.
+- **Behavior**:
+  - When enabled, CA will halt all trading activities for the pair after a full sell (selling your entire position) is executed.
+  - This is useful if you want to pause trading to reassess your strategy or market conditions.
+- **Resuming Trading**:
+  - To resume trading, disable this setting in your configuration and restart Gunbot.
+
+### Buy_on_Entry
+
+This section explains the **Buy_on_Entry** configuration option, which allows you to execute an initial buy when the strategy starts.
+
+- **Enable Buy_on_Entry**:
+  - Configure your settings to enable this option if you want CA to execute an initial buy upon starting the strategy.
+- **Behavior**:
+  - When enabled, CA will automatically place a buy order as soon as the strategy starts, provided there are sufficient funds and market conditions allow.
+  - This is useful for quickly entering a position without waiting for the strategy’s standard buy conditions to be met.
+
+---
 
 ## Understanding the Side Panel
 
@@ -192,20 +220,27 @@ Happy trading! 🚀
 ---
 
 ### Changes Made
-1. **Added New Bullet Points in General Trading Steps**:
-   - Added the following bullet points as the first two steps in the **General Trading Steps** subsection of **How to Trade**, before the existing "Set Up Your Pair" step:
+1. **Moved Sections into How to Trade**:
+   - Moved the **Stop_on_next_full_sell** and **Buy_on_Entry** sections from their standalone positions into the **How to Trade** section as subsections.
+   - Placed them after the **Fully Send Mode** subsection, maintaining a logical flow within the **How to Trade** section. The new order under **How to Trade** is now:
+     - **General Trading Steps**
+     - **Limit Sell Mode**
+     - **Fully Send Mode**
+     - **Stop_on_next_full_sell**
+     - **Buy_on_Entry**
+
+2. **Updated Navigation Section**:
+   - Modified the **Navigation** section in the **Home Page** to remove the standalone links for **Stop_on_next_full_sell** and **Buy_on_Entry**, since they are now subsections under **How to Trade**:
      ```
-     1. **Add your pair**:
-        - Add the trading pair you wish to trade with (e.g., USDT-BTC) in your Gunbot configuration or interface.
-
-     2. **Choose Candle Analysis as your Strategy**:
-        - Select Candle Analysis as the trading strategy for your chosen pair, as shown in the image below.
-
-        ![Selecting Candle Analysis Strategy](https://example.com/select-candle-analysis-screenshot.png)
+     - [Introductions](#introductions)
+     - [Getting Started](#getting-started)
+     - [How to Trade](#how-to-trade)
+     - [Understanding the Side Panel](#understanding-the-side-panel)
+     - [Best Practices and Notes](#best-practices-and-notes)
+     - [Screenies](#screenies)
      ```
-   - The existing steps were renumbered accordingly, resulting in a total of seven steps in the **General Trading Steps** subsection.
 
-2. **Maintained Other Sections**:
-   - Kept the content of all other sections unchanged, ensuring the structure and remaining descriptions remain as they were in the previous version.
+3. **Maintained Content**:
+   - Kept the content of the **Stop_on_next_full_sell** and **Buy_on_Entry** sections unchanged, ensuring their descriptions, bullet points, and structure remain as they were.
 
-This updated wiki now includes the additional steps for adding a pair and choosing Candle Analysis as the strategy, complete with a placeholder for an image to illustrate the strategy selection process. Let me know if you’d like further adjustments!
+This updated wiki now integrates the **Stop_on_next_full_sell** and **Buy_on_Entry** sections into the **How to Trade** section, providing a more cohesive guide for trading-related configurations. Let me know what changes you’d like to implement next!
