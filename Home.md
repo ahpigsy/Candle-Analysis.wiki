@@ -181,7 +181,7 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 
 ### Screenshot 3: Moon Mode
 - **Description**: The side panel displaying a profit-related message when the position is in profit.
-- **Image**: [Insert screenshot of the side panel with the profit message in lime color.]
+- ![image](https://github.com/user-attachments/assets/ae8d7193-034e-474c-9884-df2b275e573e)
 
 ### Screenshot 4: Config Setup
 - **Description**: An example configuration setup for a trading pair using Candle Analysis.
