@@ -1,9 +1,3 @@
-I'll update the description in the **DCA High-Profit Mode** bullet point under the **Notes** subsection in **Best Practices and Notes** to include the clarification that the market sell involves selling the entire quote balance.
-
-Here’s the updated wiki with the change:
-
----
-
 # Candle Analysis Wiki
 
 ## Home Page
