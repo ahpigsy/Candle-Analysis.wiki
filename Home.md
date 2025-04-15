@@ -1,4 +1,6 @@
 # Candle Analysis Wiki
+![image](https://github.com/user-attachments/assets/360c3757-2097-49f6-8db1-166aeb2289f5)
+
 
 Welcome to the official wiki for **Candle Analysis**, a powerful and user-friendly trading strategy for Gunbot, developed by Ahpigsy, the creator of Expected Move and Expected Move Plus. This wiki provides everything you need to get started, understand the strategy, and optimize your trading experience.
 
