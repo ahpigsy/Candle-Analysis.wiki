@@ -70,41 +70,30 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **Full
 
    - Enable safe mode in your configuration to avoid trading in sideways markets or during low volatility periods.
 
-5. **Monitor the Side Panel**:
-   - Use the side panel to track your position, profit, and strategy status.
-   - Look for profit-related messages to know when CA is holding for a high-profit sell.
 
-6. **Adjust Settings as Needed**:
-   - If you want an initial buy, enable the appropriate setting in your configuration.
-   - If you want to stop trading after a full sell, enable the relevant setting in your configuration.
-
-7. **Review Logs**:
-   - Check the Gunbot logs for detailed information on buy/sell decisions and skipped trades.
 
 ### Limit Sell Mode
 
-![Limit Sell Mode Overview](https://example.com/limit-sell-mode-screenshot.png)
+![image](https://github.com/user-attachments/assets/c81bd013-89f0-40c1-8203-e1d6c2b5d473)
 
 - **Enable Limit Sell Mode**: Configure your settings to enable limit sell orders.
 - **Behavior**:
   - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
   - After a buy, CA places limit sell orders at profit levels, when Limit Sell Enabled (both at the fixed profit target and the expected move percentage). Candle Analysis will calculate the profit target for you, however you can override this by putting a larger value in, rather than the default 0.5%.
+
+![image](https://github.com/user-attachments/assets/68ac400b-f3bd-4eee-8e97-67d062e115dd)
+
   - If Limit Sell at Expected Move % is enabled only 1 limit sell order is placed and that is at the Expected Move % price.
-  - This mode locks in incremental profits, preserving capital while waiting for a larger payoff.
-- **Monitoring**:
-  - Watch the `Current Message` in the side panel for buy execution messages with limit sells placed.
-  - Check the `Minimum Sell Level` to see the price at which CA will sell if not using limit orders.
+  - Limit Sell Mode locks in incremental profits, preserving capital while waiting for a larger payoff.
 
 ### Fully Send Mode
+
+![image](https://github.com/user-attachments/assets/5b714cfe-7d85-4b2a-9d15-7929fa0eaf1c)
+
 - **Disable Limit Sell Mode**: Configure your settings to disable limit sell orders.
 - **Behavior**:
   - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
   - CA holds your quote asset, selling only at the most opportune moment to capture the highest profit (when the price exceeds the `Minimum Sell Level` and a market reversal is detected).
-- **Monitoring**:
-  - Watch for buy execution messages in the side panel indicating CA is awaiting the `Minimum Sell Level`.
-  - Look for profit-related messages when your position is in profit and the price is above the `Minimum Sell Level`.
-
----
 
 ## Understanding the Side Panel
 
