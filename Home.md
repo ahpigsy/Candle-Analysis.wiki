@@ -183,12 +183,12 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 
 ### Screenshot 3: Moon Mode
 - **Description**: The side panel displaying a profit-related message when the position is in profit.
-- ![image](https://github.com/user-attachments/assets/ae8d7193-034e-474c-9884-df2b275e573e)
+![image](https://github.com/user-attachments/assets/ae8d7193-034e-474c-9884-df2b275e573e)
 
 ### Screenshot 4: Maximising Profit
 - **Description**: I'm posting this as a small but significant feature of Candle Analysis. Here we have a pair in profit over the Mimimum Sell Level. Normally when a pull back is detected the strategy would sell all it's quote. However in this case the pull back hasn't been confirmed but instead a new green candle formed. The strategy instead decides to buy more quote and search for even more profit. 
 Imagine this happening regularly if we ever get the bull run. The potential of significant profits.
-- ![image](https://github.com/user-attachments/assets/985c1062-1738-43c7-bfe1-dc53a3645ef9)
+![image](https://github.com/user-attachments/assets/985c1062-1738-43c7-bfe1-dc53a3645ef9)
 
 
 ## Conclusion
