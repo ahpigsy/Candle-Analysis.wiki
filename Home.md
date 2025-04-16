@@ -181,8 +181,8 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 - **Description**: A log and side panel update showing a successful buy execution with limit sells placed.
 - **Image**: [Insert screenshot of the Gunbot logs and side panel showing a buy execution message.]
 
-### Screenshot 3: Panel Messages
-- **Description**: The side panel displaying a profit-related message when the position is in Moon Mode.  CA will not sell until the most opportune time is found. Extending profits to their maximum.
+### Screenshot 3: Descriptive Panel Messages
+- **Description**: The side panel displays appropriate messages in accordance with what's happening with it's current decision making. In this case a profit-related message when the position is in Moon Mode.  CA will not sell until the most opportune time is found. Extending profits to their maximum.
 ![image](https://github.com/user-attachments/assets/ae8d7193-034e-474c-9884-df2b275e573e)
 
 ### Screenshot 4: Maximising Profit
