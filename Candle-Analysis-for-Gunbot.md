@@ -174,7 +174,7 @@ The Candle Analysis side panel provides real-time insights into your trading act
 
 ## Screenies
 
-Here are some screenshots to help you visualize Candle Analysis in action. (Note: Since I cannot generate or upload images, these are placeholders for you to add actual screenshots.)
+Here are some screenshots to help you visualize Candle Analysis in action.
 
 ### Screenshot 1: What a CA trade looks like
 - **Description**: CA 'eye balls' candle action to buy low and sell high. Using DCA to maximise capital usage. Then holding your position increasing profit until the right pullback is detected and your position is sold.  Incremental buy/sells occur in a sidways market. CA will then hold off buying when a downturn is detected. Waiting for the next uptrend to buy.
