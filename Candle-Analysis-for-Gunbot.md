@@ -143,7 +143,7 @@ The Candle Analysis side panel provides real-time insights into your trading act
 - **`Trading Limit`**: The amount of base currency to spend per buy, as set in your configuration.
 - **`Trading Period`**: The candle period used for trading, as set in your configuration.
 - **`Current Message`**: The current status message (e.g., messages indicating buy/sell actions or waiting states).
-- **`Expected Move % Range`**: The expected price movement range as a percentage, based on historical candle data.
+- **`Expected Move % Range`**: The expected price movement range for the candle period as a percentage, based on historical candle data.
 - **`Limit Sell Enabled`**: Displays `O` (enabled, green) or `X` (disabled, red) based on your configuration.
 - **`Limit Sell at EM%`**: Displays `O` (enabled, green) or `X` (disabled, red) based on your configuration.
 - **`Safe Mode`**: Displays `O` (enabled, green) or `X` (disabled, red) based on your configuration.
