@@ -78,7 +78,7 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **DCA 
 - **Behavior**:
   - CA identifies buying opportunities using a unique algorithm that detects candle patterns.
   - CA uses dollar-cost averaging (DCA) to build your position by placing market buy orders at regular intervals, based on your configured trading limit, whenever buy conditions are met.
-  - After a buy, CA places limit sell orders at profit levels, when Limit Sell Enabled (both at the fixed profit target and the expected move percentage). Candle Analysis will calculate the profit target for you, however you can override this by putting a larger value in, rather than the default 0.5%.
+  - After a buy, CA places limit sell orders at profit levels, when Limit Sell Enabled (both at the fixed profit target and the expected move percentage). Candle Analysis will calculate the profit target for you, however you can override this by putting a larger profit value in, rather than the default 0.5%.
 
    ![image](https://github.com/user-attachments/assets/68ac400b-f3bd-4eee-8e97-67d062e115dd)
 - **Behavior**:
