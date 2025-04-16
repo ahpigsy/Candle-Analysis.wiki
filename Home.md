@@ -180,9 +180,9 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 - **Description**: CA 'eye balls' candle action to buy low and sell high. Using DCA to maximise capital usage. Then holding your position increasing profit until the right pullback is detected and your position is sold.  Incremental buy/sells occur in a sidways market. CA will then hold off buying when a downturn is detected. Waiting for the next uptrend to buy.
 ![image](https://github.com/user-attachments/assets/54b712e0-8817-4a11-af82-ec96eae537b1)
 
-### Screenshot 2: Side Panel 
-- **Description**: A log and side panel update showing a successful buy execution with limit sells placed.
-- **Image**: [Insert screenshot of the Gunbot logs and side panel showing a buy execution message.]
+### Screenshot 2: Wild Limit Sell Action 
+- **Description**: This show some bull run action when using limit sells. If LIMIT_SELL_ENABLED is on, limit sells are placed above market buys at profit target levels (Profit Target and/or Expected Move %)
+![image](https://github.com/user-attachments/assets/3eb7f0f2-e170-4d0a-b18f-051de853ae3b)
 
 ### Screenshot 3: Descriptive Panel Messages
 - **Description**: The side panel displays appropriate messages in accordance with what's happening with it's current decision making. In this case a profit-related message when the position is in Moon Mode.  CA will not sell until the most opportune time is found. Extending profits to their maximum.
