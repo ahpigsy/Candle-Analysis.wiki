@@ -81,7 +81,7 @@ Candle Analysis offers two primary trading modes: **Limit Sell Mode** and **DCA 
   - After a buy, CA places limit sell orders at profit levels, when Limit Sell Enabled (both at the fixed profit target and the expected move percentage). Candle Analysis will calculate the profit target for you, however you can override this by putting a larger value in, rather than the default 0.5%.
 
    ![image](https://github.com/user-attachments/assets/68ac400b-f3bd-4eee-8e97-67d062e115dd)
-
+- **Behavior**:
   - If Limit Sell at Expected Move % is enabled only 1 limit sell order is placed and that is at the Expected Move % price.
   - Limit Sell Mode locks in incremental profits, preserving capital while waiting for a larger payoff.
 
