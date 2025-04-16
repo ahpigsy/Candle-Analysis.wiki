@@ -181,7 +181,7 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 ![image](https://github.com/user-attachments/assets/54b712e0-8817-4a11-af82-ec96eae537b1)
 
 ### Screenshot 2: Wild Limit Sell Action 
-- **Description**: This show some bull run action when using limit sells. If LIMIT_SELL_ENABLED is on, limit sells are placed above market buys at profit target levels (Profit Target and/or Expected Move %)
+- **Description**: This shows some bull run action when using limit sells. If LIMIT_SELL_ENABLED is on, limit sells are placed above market buys at profit target levels (Profit Target and/or Expected Move %)
 ![image](https://github.com/user-attachments/assets/3eb7f0f2-e170-4d0a-b18f-051de853ae3b)
 
 ### Screenshot 3: Descriptive Panel Messages
