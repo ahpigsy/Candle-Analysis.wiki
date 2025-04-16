@@ -123,6 +123,9 @@ This section explains the **Buy_on_Entry** configuration option, which allows yo
 
 The Candle Analysis side panel provides real-time insights into your trading activity and strategy performance. It’s divided into two sections: **FINANCIAL** and **TRADING INFO**.
 
+![image](https://github.com/user-attachments/assets/23acccc0-02ba-4f36-b80e-c46ddbaeaea5)
+
+
 ### FINANCIAL Section
 - **`% Profit Vol (ROI)`**: The Return on Investment (ROI) as a percentage, calculated as `(totalPnl / totalCost) * 100`.
 - **`Average Buy Price`**: The average buy price (ABP) of your current position. Displays `0.000000` if no significant position exists.
@@ -177,7 +180,7 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 - **Description**: CA 'eye balls' candle action to buy low and sell high. Using DCA to maximise capital usage. Then holding your position increasing profit until the right pullback is detected and your position is sold.  Incremental buy/sells occur in a sidways market. CA will then hold off buying when a downturn is detected. Waiting for the next uptrend to buy.
 ![image](https://github.com/user-attachments/assets/54b712e0-8817-4a11-af82-ec96eae537b1)
 
-### Screenshot 2: Buy Execution
+### Screenshot 2: Side Panel 
 - **Description**: A log and side panel update showing a successful buy execution with limit sells placed.
 - **Image**: [Insert screenshot of the Gunbot logs and side panel showing a buy execution message.]
 
