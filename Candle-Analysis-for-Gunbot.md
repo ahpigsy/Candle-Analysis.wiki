@@ -193,6 +193,11 @@ Here are some screenshots to help you visualize Candle Analysis in action. (Note
 Imagine this happening regularly if we ever get the bull run. The potential of significant profits.
 ![image](https://github.com/user-attachments/assets/985c1062-1738-43c7-bfe1-dc53a3645ef9)
 
+### Screenshot 5: Buys when Limit Sell Enabled On
+- **Description**: CA detects a move to the upside and places a market buy. Because Limit Sell Enabled is on 2 Limit Sell orders are placed. One at the Target Profit and the other at the Expected Move % Range.
+![image](https://github.com/user-attachments/assets/503a1222-06ef-4731-82ba-41a8067b4b90)
+
+
 
 ## Conclusion
 This wiki provides a comprehensive guide to using Candle Analysis with Gunbot. By following the steps in **Getting Started**, learning **How to Trade**, understanding the **Side Panel**, and applying **Best Practices**, you can effectively trade with CA and maximize your profits. For further assistance, join the Expected Move Telegram community at [https://t.me/+lyDYxBTV0atkMTc1](https://t.me/+lyDYxBTV0atkMTc1) and reach out to Ahpigsy.
