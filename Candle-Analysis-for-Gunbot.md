@@ -194,8 +194,8 @@ Imagine this happening regularly if we ever get the bull run. The potential of s
 ![image](https://github.com/user-attachments/assets/985c1062-1738-43c7-bfe1-dc53a3645ef9)
 
 ### Screenshot 5: Buys when Limit Sell Enabled On
-- **Description**: CA detects a move to the upside and places a market buy. Because Limit Sell Enabled is on 2 Limit Sell orders are placed. One at the Target Profit and the other at the Expected Move % Range.
-![image](https://github.com/user-attachments/assets/503a1222-06ef-4731-82ba-41a8067b4b90)
+- **Description**: CA detects a move to the upside and places a market buy. Because Limit Sell Enabled is on, 2 Limit Sell orders are placed. One at the Target Profit and the other at the Expected Move % Range.
+![image](https://github.com/user-attachments/assets/bb28affa-98e6-4606-b919-6e8780ac2b57)
 
 
 
