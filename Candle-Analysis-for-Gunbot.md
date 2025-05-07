@@ -117,6 +117,16 @@ This section explains the **Buy_on_Entry** configuration option, which allows yo
   - When enabled, CA will automatically place a buy order as soon as the strategy starts, provided there are sufficient funds and market conditions allow.
   - This is useful for quickly entering a position without waiting for the strategy’s standard buy conditions to be met.
 
+
+### Sell at Minimum Sell Level
+
+This section explains the Sell at Minimum Sell Level configuration option, introduced in CA V1.50, which allows you to sell immediately once the price reaches the Minimum Sell Level, bypassing the pullback detection used in DCA High-Profit mode.
+
+- **Enable Sell at Minimum Sell Level**:
+  - Configure your settings to enable this option if you want CA to sell immediately when the price reaches the Minimum Sell Level.
+- **Behavior**:
+  - When enabled, CA will monitor the price and execute a market sell order for the entire quote balance as soon as the price reaches or exceeds the Minimum Sell Level, without waiting for a pullback.
+  - This is useful for locking in profits quickly once your profit target is met, rather than waiting for a potential market reversal.
 ---
 
 ## Understanding the Side Panel
