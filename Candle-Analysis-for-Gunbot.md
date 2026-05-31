@@ -182,6 +182,110 @@ The Candle Analysis side panel provides real-time insights into your trading act
 
 ---
 
+**✅ FULL REVISED VERSION**  
+*(Ready to copy and paste into your wiki)*
+
+---
+
+### Volatility Breakout System (New in v1.86+)
+
+The **Volatility Breakout System** detects strong impulsive moves by monitoring the strategy’s **Volatility Score**.
+
+A breakout buy is triggered when:
+- `VOLATILITY_BREAKOUT` = **true**
+- Current **Volatility Score** > `VOLATILITY_BREAKOUT_VALUE`
+- Price is above the **Expected High**
+- Heikin Ashi candle is **green**
+
+---
+
+### Settings
+
+
+
+- **VOLATILITY_BREAKOUT** — Enable/disable the system
+- **VOLATILITY_BREAKOUT_VALUE** — Volatility threshold required to trigger a breakout buy
+
+---
+
+### How the Threshold Works
+
+The `VOLATILITY_BREAKOUT_VALUE` controls **how easily** the strategy enters breakout trades:
+
+| Setting              | VOLATILITY_BREAKOUT_VALUE | Behavior                                      | Trade Frequency |
+|----------------------|---------------------------|-----------------------------------------------|-----------------|
+| **Mad Aggressive**   | **1 – 10**                | Triggers on very low volatility               | Extremely high  |
+| **Aggressive**       | **11 – 15**               | Triggers easily on moderate volatility        | High            |
+| **Balanced**         | **15 – 20**               | Good balance between frequency and quality    | Medium          |
+| **Conservative**     | **20+**                   | Only triggers on very strong moves            | Low             |
+
+**Key Rule:**
+- **Lower value** = Easier to trigger → **More aggressive** (more breakout buys)
+- **Higher value** = Harder to trigger → **More conservative** (fewer but stronger trades)
+
+> **Note:** Breakout buys are **less frequent** on higher timeframes (e.g. 240min or 720min) because the **Expected High** is significantly higher, requiring a much larger price move to trigger.
+
+---
+
+### Buy & Sell Behavior
+
+When a **Volatility Breakout Buy** is triggered, the bot places a **market buy**.  
+
+The accompanying **sell** is placed according to your normal sell settings (`Sell at MSL` and `Limit Sell at EM%`).
+
+---
+
+### Multiple Volatility Breakout Buys (Same Candle Rules)
+
+The Volatility Breakout system has specific rules to control how many breakout buys can occur on the **same candle**.
+
+#### Core Rules:
+
+| Situation                                      | Allowed? | Explanation |
+|------------------------------------------------|----------|-----------|
+| First Volatility Breakout Buy on a candle      | ✅ Yes   | Normal trigger |
+| Second Volatility Breakout Buy on the **same candle** | ✅ Yes   | **Only allowed if a sell occurred** after the first buy |
+| Third (or more) Volatility Breakout Buy        | ❌ No    | Blocked until the next candle |
+
+#### How It Works in Practice:
+
+1. **First Breakout Buy**  
+   The bot buys and sets `buyLock = true`. No further breakout buys are allowed on this candle **unless** a sell happens.
+
+2. **Re-entry After Sell (Same Candle)**  
+   If a sell occurs on the same candle, the strategy allows **one more breakout buy**.  
+   You will see this message in the log:  
+   > `Allowing re-entry breakout buy after sell on same candle`
+
+3. **After the Second Buy**  
+   Once the second breakout buy has occurred, the candle is now **fully blocked** until a new candle starts.
+
+#### Important Notes:
+- This re-entry rule only applies to **Volatility Breakout Buys**.
+- The system still respects your normal `timeSinceLastBuy` cooldown.
+
+---
+
+### Recommended Starting Values
+
+- **Best starting point**: `15` (Balanced)
+- Want **more trades**? → Use **11 – 14**
+- Want **fewer but higher quality** trades? → Use **18 – 22**
+
+---
+
+### How to Use
+
+1. Set `VOLATILITY_BREAKOUT` to **true**
+2. Choose your `VOLATILITY_BREAKOUT_VALUE`
+3. Monitor the log for messages like:
+   > `🚀 VOL BREAKOUT BUY | Vol=19.42 > 15 | Green HA`
+
+You can run this system together with normal buys — the strategy will automatically use the correct logic for each.
+
+
+---
+
 ## Screenies
 
 Here are some screenshots to help you visualize Candle Analysis in action.
