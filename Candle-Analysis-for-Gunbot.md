@@ -204,7 +204,35 @@ A breakout buy is triggered when:
 - **VOLATILITY_BREAKOUT** — Enable/disable the system
 - **VOLATILITY_BREAKOUT_VALUE** — Volatility threshold required to trigger a breakout buy
 
+
+**✅ Updated Section** (with your clarification added)
+
 ---
+
+### Volatility Indicator Display
+
+The **Volatility Indicator** is **always displayed** in the side panel:
+
+
+
+- **Left number** = Current **Volatility Score** (e.g. `20.83`)
+- **Right number** = Your configured `VOLATILITY_BREAKOUT_VALUE` (e.g. `15`)
+
+**Example:** `20.83 / 15` means the current volatility is **20.83** and your breakout threshold is set to **15**.
+
+---
+
+### When Are Volatility Breakout Buys Active?
+
+Volatility Breakout buys are **active** when **both** of these conditions are met:
+
+- `VOLATILITY_BREAKOUT` is set to **true**
+- Current **Volatility Score** > `VOLATILITY_BREAKOUT_VALUE`
+
+When these two conditions are true (and price is above the Expected High with a green HA candle), the strategy will execute volatility breakout buys.
+
+---
+
 
 ### How the Threshold Works
 
