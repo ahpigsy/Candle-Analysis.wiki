@@ -12,6 +12,7 @@ Candle Analysis (CA) leverages visual candle pattern analysis to identify prime 
 - [How to Trade](#how-to-trade)
 - [Understanding the Side Panel](#understanding-the-side-panel)
 - [Best Practices and Notes](#best-practices-and-notes)
+- [Volatility Breakout System] (#Volatility Breakout System (New in v1.86+))
 - [Screenies](#screenies)
 
 ---
