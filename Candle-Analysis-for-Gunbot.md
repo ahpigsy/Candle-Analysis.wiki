@@ -271,11 +271,15 @@ The Volatility Breakout system has specific rules to control how many breakout b
 
 ### Recommended Starting Values
 
-- **Best starting point**: `15` (Balanced)
+- **Best starting point**: `15` or `16` (Balanced)
 - Want **more trades**? → Use **11 – 14**
 - Want **fewer but higher quality** trades? → Use **18 – 22**
 
+**Important:** Before placing any new `VOLATILITY_BREAKOUT_VALUE`, always monitor the **Volatility Score** in the message panel. Calculated values can change rapidly without notice.
+
 ---
+
+Would you like me to send you the **full final version** again with this note already included in the correct place?
 
 ### How to Use
 
