@@ -199,31 +199,16 @@ A breakout buy is triggered when:
 ### Settings
 
 <img width="677" height="101" alt="image" src="https://github.com/user-attachments/assets/089653b1-5954-46d5-9862-85fee533bf66" />
+<img width="117" height="104" alt="image" src="https://github.com/user-attachments/assets/80c2a64a-ffbd-44df-8394-10fe3371f618" />
 
 
 - **VOLATILITY_BREAKOUT** — Enable/disable the system
 - **VOLATILITY_BREAKOUT_VALUE** — Volatility threshold required to trigger a breakout buy
 
 
-**✅ Updated Section** (with your clarification added)
-
 ---
 
-### Volatility Indicator Display
 
-The **Volatility Indicator** is **always displayed** in the side panel:
-
-
-
-- **Left number** = Current **Volatility Score** (e.g. `20.83`)
-- **Right number** = Your configured `VOLATILITY_BREAKOUT_VALUE` (e.g. `15`)
-
-**Example:** `20.83 / 15` means the current volatility is **20.83** and your breakout threshold is set to **15**.
-
-<img width="100" height="61" alt="image" src="https://github.com/user-attachments/assets/f7ad81d6-9ed5-4afe-82a4-5f5f6ba5362a" />
-
-
----
 
 
 ### How the Threshold Works
