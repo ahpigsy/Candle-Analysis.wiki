@@ -180,10 +180,6 @@ The Candle Analysis side panel provides real-time insights into your trading act
 - **Market Volatility**:
   - CA performs best in trending markets. In choppy or sideways markets, safe mode can help avoid unprofitable trades.
 
----
-
-**✅ FULL REVISED VERSION**  
-*(Ready to copy and paste into your wiki)*
 
 ---
 
