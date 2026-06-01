@@ -197,6 +197,7 @@ A breakout buy is triggered when:
 
 ### Settings
 
+<img width="677" height="101" alt="image" src="https://github.com/user-attachments/assets/089653b1-5954-46d5-9862-85fee533bf66" />
 
 
 - **VOLATILITY_BREAKOUT** — Enable/disable the system
