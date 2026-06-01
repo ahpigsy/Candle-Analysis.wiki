@@ -220,16 +220,8 @@ The **Volatility Indicator** is **always displayed** in the side panel:
 
 **Example:** `20.83 / 15` means the current volatility is **20.83** and your breakout threshold is set to **15**.
 
----
+<img width="100" height="61" alt="image" src="https://github.com/user-attachments/assets/f7ad81d6-9ed5-4afe-82a4-5f5f6ba5362a" />
 
-### When Are Volatility Breakout Buys Active?
-
-Volatility Breakout buys are **active** when **both** of these conditions are met:
-
-- `VOLATILITY_BREAKOUT` is set to **true**
-- Current **Volatility Score** > `VOLATILITY_BREAKOUT_VALUE`
-
-When these two conditions are true (and price is above the Expected High with a green HA candle), the strategy will execute volatility breakout buys.
 
 ---
 
